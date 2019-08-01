@@ -1,0 +1,6 @@
+Welcome to the macemu wiki!
+
+I am NOT hosting the following which is used by https://jamesfriend.com.au/projects/basiliskii/BasiliskII-worker.html:
+
+* https://jamesfriend.com.au/projects/basiliskii/Quadra-650.rom
+* https://jamesfriend.com.au/projects/basiliskii/MacOS753_.img
